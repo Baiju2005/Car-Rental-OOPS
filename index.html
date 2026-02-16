@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vehicle Rental System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Vehicle Rental System</h1>
+
+    <div class="form-container">
+        <form id="vehicleForm">
+
+            <input type="text" id="name" placeholder="Vehicle Name" required>
+
+            <select id="type" required>
+                <option value="Car">Car</option>
+                <option value="Bike">Bike</option>
+                <option value="Truck">Truck</option>
+            </select>
+
+            <input type="number" id="price" placeholder="Price Per Day" required>
+
+            <button type="submit">Add Vehicle</button>
+
+        </form>
+    </div>
+
+    <h2>Available Vehicles</h2>
+    <div id="vehicleContainer" class="vehicle-container"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
